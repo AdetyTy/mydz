@@ -1,1 +1,0 @@
-3  93 575 test/resources/task5/test_input_2.txt
